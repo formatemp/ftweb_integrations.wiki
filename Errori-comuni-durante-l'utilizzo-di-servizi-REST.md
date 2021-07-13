@@ -1,16 +1,15 @@
 # Utilizzo di client Microsoft based #
 Durante l'utilizzo di client di connessione basati su tecnologia Microsoft potrebbero verificarsi degli errori di comunicazione che impediscano il corretto collegamento con la piattaforma FTWEB.\
-Nel dettaglio:
 
 ***
 
-Se usate la classe RestSharp dovete procedere con l'inserimento di queste due righe prima della chiamata RESTful verso FTWEB:\
+Se usate la classe **RestSharp** dovete procedere con l'inserimento di queste due righe prima della chiamata RESTful verso FTWEB:\
 `ServicePointManager.Expect100Continue = false;`\
 `ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;`
 
 ***
 
-Se usate un client VB che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete provare a sostituire un esempio di chiamata implementata nel seguente modo:\
+Se usate un **client VB** che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete provare a sostituire un esempio di chiamata implementata nel seguente modo:\
 \
 **`Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`**\
 `Set XMLServer = CreateObject("Msxml2.ServerXMLHTTP.6.0")`\
