@@ -12,7 +12,7 @@ ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProt
 
 Se usate un client VB che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete provare a sostituire un esempio di chiamata implementata nel seguente modo:\
 \
-`Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`\
+**`Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`**\
 `Set XMLServer = CreateObject("Msxml2.ServerXMLHTTP.6.0")`\
 `XMLServer.setTimeouts ResolveTimeoutMs, ConnectTimeoutMs, SendTimeoutMs, ReceiveTimeoutMs`\
 \
@@ -22,9 +22,9 @@ Se usate un client VB che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete pr
 `XMLServer.send (My_XML_Request_String_or_XML_Document)`\
 `Failure = (XMLServer.Status <> 200)`\
 `If Not Failure Then XMLReceive.loadXML (XMLServer.ResponseXML.XML)`\
-
-con la seguente:\
-`Set XMLServer = CreateObject("**WinHttp.WinHttpRequest.5.1**")`\
+\
+con la seguente:\\
+**`Set XMLServer = CreateObject("WinHttp.WinHttpRequest.5.1")`**\
 `Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`\
 `XMLServer.setTimeouts ResolveTimeoutMs, ConnectTimeoutMs, SendTimeoutMs, ReceiveTimeoutMs`\
 \
