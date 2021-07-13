@@ -5,7 +5,10 @@ Nel dettaglio:
 `ServicePointManager.Expect100Continue = false;
 ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;`
 
+***
+
 - Se usate un client VB che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete provare a sostituire un esempio di chiamata implementata nel seguente modo:
+
 `Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`
 `Set XMLServer = CreateObject("Msxml2.ServerXMLHTTP.6.0")`
 `XMLServer.setTimeouts ResolveTimeoutMs, ConnectTimeoutMs, SendTimeoutMs, ReceiveTimeoutMs`
