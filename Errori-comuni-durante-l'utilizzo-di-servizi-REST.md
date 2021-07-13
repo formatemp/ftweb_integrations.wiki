@@ -7,7 +7,7 @@ Durante l'utilizzo di client di connessione basati su tecnologia Microsoft potre
 
 ***
 
-Se usate la classe **RestSharp** dovete procedere con l'inserimento di queste due righe prima della chiamata RESTful verso FTWEB:\
+Se usate la classe **RestSharp** (C#) dovete procedere con l'inserimento di queste due righe prima della chiamata RESTful verso FTWEB:\
 `ServicePointManager.Expect100Continue = false;`\
 `ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;`
 
