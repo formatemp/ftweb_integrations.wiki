@@ -5,8 +5,8 @@ Nel dettaglio:\
 ***
 
 Se usate la classe RestSharp dovete procedere con l'inserimento di queste due righe prima della chiamata RESTful verso FTWEB:\
-`ServicePointManager.Expect100Continue = false;\
-ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;`
+`ServicePointManager.Expect100Continue = false;`\
+`ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls;`
 
 ***
 
