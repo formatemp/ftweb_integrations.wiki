@@ -1,4 +1,4 @@
-# Utilizzo di client Microsoft based#
+# Utilizzo di client Microsoft based #
 Durante l'utilizzo di client di connessione basati su tecnologia Microsoft potrebbero verificarsi degli errori di comunicazione che impediscano il corretto collegamento con la piattaforma FTWEB.
 Nel dettaglio:\
 
