@@ -1,5 +1,5 @@
 # Protocollo di comunicazione TLS 1.2 #
-Ricordiamo che FTWEB **non supporta il protocollo TLS 1.0** e si raccomanda di implementare le chiamate RESTful abilitando il protocollo TLS 1.2.
+Ricordiamo che FTWEB **non supporta il protocollo TLS 1.0** e si raccomanda di implementare le chiamate RESTful abilitando il protocollo **TLS 1.2**.
 
 
 ## Utilizzo di client Microsoft based ##
