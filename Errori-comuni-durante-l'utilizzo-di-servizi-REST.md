@@ -23,7 +23,8 @@ Se usate un client VB che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete pr
 `Failure = (XMLServer.Status <> 200)`\
 `If Not Failure Then XMLReceive.loadXML (XMLServer.ResponseXML.XML)`\
 \
-con la seguente:\\
+con la seguente:\
+\
 **`Set XMLServer = CreateObject("WinHttp.WinHttpRequest.5.1")`**\
 `Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`\
 `XMLServer.setTimeouts ResolveTimeoutMs, ConnectTimeoutMs, SendTimeoutMs, ReceiveTimeoutMs`\
