@@ -4,6 +4,8 @@ Ricordiamo che FTWEB **non supporta il protocollo TLS 1.0** e si raccomanda di i
 
 ## Utilizzo di client Microsoft based ##
 Durante l'utilizzo di client di connessione basati su tecnologia Microsoft potrebbero verificarsi degli errori di comunicazione che impediscano il corretto collegamento con la piattaforma FTWEB.
+Se si utilizza un client basato su Windows 7 (o Windows Server 2008) e non si riesce a contattare FTWEB bisogna procedere con l'installazione di un aggiornamento di windows dettagliato in questa [pagina](https://support.microsoft.com/it-it/topic/aggiornamento-per-abilitare-tls-1-1-e-tls-1-2-come-protocolli-sicuri-predefiniti-in-winhttp-in-windows-c4bd73d2-31d7-761e-0178-11268bb10392), dato che è di difficile individuazione il file da scaricare e installare è il [seguente](https://download.microsoft.com/download/0/6/5/0658B1A7-6D2E-474F-BC2C-D69E5B9E9A68/MicrosoftEasyFix51044.msi).
+
 
 ***
 
