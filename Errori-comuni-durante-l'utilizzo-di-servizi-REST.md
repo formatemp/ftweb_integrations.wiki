@@ -45,7 +45,10 @@ con la seguente:\
 `Failure = (XMLServer.Status <> 200)`\
 `If Not Failure Then XMLReceive.loadXML (XMLServer.ResponseText)`\
 
-Se invece aveste necessità di prendere dalla chiamata di autenticazione i cookies e metterli in un'unica variabile potreste utilizzare la seguente istruzione:\
+Se invece aveste necessità di prendere dalla chiamata di autenticazione i cookies e metterli in un'unica variabile (VBA) potreste utilizzare la seguente istruzione:\
+   `Dim cookieAux as variant`
+   `Dim Cookie as String`
+   `...`
    `cookieAux = http.GetAllResponseHeaders`\
     `cookieAux = Strings.Split(cookieAux, Chr(13) & Chr(10))`\
     `For i = 0 To UBound(cookieAux) - 1`\
