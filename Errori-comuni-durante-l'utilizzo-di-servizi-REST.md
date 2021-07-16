@@ -47,8 +47,8 @@ con la seguente:\
 
 Se invece aveste necessità di prendere dalla chiamata di autenticazione i cookies e metterli in un'unica variabile (VBA) potreste utilizzare la seguente istruzione:\
    `Dim cookieAux as variant`
-   `Dim Cookie as String`
-   `...`
+   `Dim Cookie as String`\
+   `...`\
    `cookieAux = http.GetAllResponseHeaders`\
     `cookieAux = Strings.Split(cookieAux, Chr(13) & Chr(10))`\
     `For i = 0 To UBound(cookieAux) - 1`\
