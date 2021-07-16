@@ -52,7 +52,6 @@ Se invece aveste necessità di prendere dalla chiamata di autenticazione i cooki
    `cookieAux = http.GetAllResponseHeaders`\
     `cookieAux = Strings.Split(cookieAux, Chr(13) & Chr(10))`\
     `For i = 0 To UBound(cookieAux) - 1`\
-       `Debug.Print cookieAux(i)`\
         `If InStr(cookieAux(i), "Set-Cookie: ") > 0 Then`\
             `Cookie = Cookie + Mid(cookieAux(i), Len("Set-Cookie: "), InStr(cookieAux(i), ";") - Len("Set-Cookie: ")) + "; "`\
         `End If`\
