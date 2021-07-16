@@ -15,7 +15,7 @@ Se usate la classe **RestSharp** (C#) dovete procedere con l'inserimento di ques
 
 ***
 
-Se usate un **client VB** che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potete provare a sostituire un esempio di chiamata implementata nel seguente modo:\
+Se usate un **client VB** che sfrutta l'oggetto **Msxml2.DOMDocument.6.0** potrebbe essere necessario (ma non indispensabile) provare a sostituire un esempio di chiamata implementata nel seguente modo:\
 \
 **`Set XMLReceive = CreateObject("Msxml2.DOMDocument.6.0")`**\
 `Set XMLServer = CreateObject("Msxml2.ServerXMLHTTP.6.0")`\
